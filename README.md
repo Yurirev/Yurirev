@@ -46,7 +46,7 @@
 <h3 align="center">Estatísticas do GitHub</h3>
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=oReversi&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Yurirev&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=oReversi&layout=compact&theme=dracula&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
 </p>
 
