@@ -3,14 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Reversi!+%F0%9F%91%8B;Estudando+Java+do+zero;Futuro+aluno+de+ADS+(2027);Criando+o+Terras+Rubras+%F0%9F%8E%B2" alt="Olá, meu nome é Reversi!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Reversi!;Estudando+Java+do+zero;Futuro+aluno+de+ADS+(2027);Criando+o+Terras+Rubras" alt="Olá, meu nome é Reversi!" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,vscode,git,github&theme=dark&perline=4" alt="Java, VS Code, Git e GitHub" />
+  </a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:006bed,100:0d1117&height=2" alt="" />
@@ -19,23 +18,23 @@
 <tr>
 <td valign="top" width="58%">
 
-### 🌱 No momento
+### No momento
 
-- 🎓 Matriculado em **Análise e Desenvolvimento de Sistemas (ADS)**, com início em 2027
-- ☕ Estudando **Java** do zero, registrando cada exercício no [estudos-java](https://github.com/oReversi/estudos-java)
-- 🧠 Praticando **lógica de programação** com Java e Portugol
-- 🎲 Criando o **Terras Rubras**, um sistema de RPG de mesa ambientado no sertão, com cangaço e elementos mágicos
-- 🛠️ Aprendendo programação para construir minhas próprias ferramentas
+- Já estou matriculado em **Análise e Desenvolvimento de Sistemas (ADS)**. As aulas começam em 2027.
+- Estudo **Java** do zero e guardo cada exercício no [estudos-java](https://github.com/oReversi/estudos-java).
+- Pratico **lógica de programação** com Java e Portugol.
+- Estou criando o **Terras Rubras**, um sistema de RPG de mesa que se passa no sertão, com cangaço e elementos sobrenaturais.
+- Aprendo a programar para construir as minhas próprias ferramentas.
 
 </td>
 <td valign="top" width="42%">
 
-### 🔭 Próximos passos
+### Próximos passos
 
-- [ ] Métodos e organização de código em Java
-- [ ] Menu único juntando todos os exercícios
-- [ ] Orientação a objetos
-- [ ] Aprofundar no Git/GitHub para versionamento
+- [ ] Organizar o código Java em métodos
+- [ ] Juntar todos os exercícios num menu só
+- [ ] Aprender orientação a objetos
+- [ ] Ir mais fundo em Git e GitHub
 
 </td>
 </tr>
@@ -43,7 +42,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:006bed,100:0d1117&height=2" alt="" />
 
-<h3 align="center">⚙️ Estatísticas do GitHub</h3>
+<h3 align="center">Estatísticas do GitHub</h3>
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=oReversi&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
@@ -60,7 +59,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:006bed,100:0d1117&height=2" alt="" />
 
-<h3 align="center">📫 Contato</h3>
+<h3 align="center">Contato</h3>
 
 <p align="center">
   <a href="https://discord.com/users/1204764081517633616">
