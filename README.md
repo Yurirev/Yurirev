@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,vscode,git,github&theme=dark&perline=4" alt="Java, VS Code, Git e GitHub" />
+    <img src="https://skillicons.dev/icons?i=java,html,css,js,vscode,git,github&theme=dark&perline=7" alt="Java, HTML, CSS, JavaScript, VS Code, Git e GitHub" />
   </a>
 </p>
 
