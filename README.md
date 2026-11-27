@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Reversi!;Estudando+Java+do+zero;Futuro+aluno+de+ADS+(2027);Criando+o+Terras+Rubras" alt="Olá, meu nome é Reversi!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Reversi!;Estudando+Java+do+zero;Foco+em+back-end%2C+rumo+ao+full+stack;Futuro+aluno+de+ADS+(2027);Criando+o+Terras+Rubras" alt="Olá, meu nome é Reversi!" />
 </p>
 
 <p align="center">
@@ -25,6 +25,7 @@
 - Pratico **lógica de programação** com Java e Portugol.
 - Estou criando o **Terras Rubras**, um sistema de RPG de mesa que se passa no sertão, com cangaço e elementos sobrenaturais.
 - Aprendo a programar para construir as minhas próprias ferramentas.
+- Quero me especializar em **back-end** e, mais para frente, aprender **front-end** para trabalhar como **full stack**.
 
 </td>
 <td valign="top" width="42%">
