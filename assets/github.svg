@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="206" viewBox="0 0 1040 206">
+  <g fill="#e1f6e9"><rect width="513" height="206" rx="12"/><rect x="527" width="513" height="206" rx="12"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#17432e">
+    <g font-size="23" font-weight="700"><text x="28" y="41">Yurirev no GitHub</text><text x="555" y="41">Linguagens mais usadas</text></g>
+    <circle cx="420" cy="110" r="60" fill="none" stroke="#b4e4c9" stroke-width="10"/>
+    <circle cx="420" cy="110" r="60" fill="none" stroke="#107246" stroke-width="10" stroke-dasharray="191.16 377" transform="rotate(-90 420 110)" stroke-linecap="round"/>
+    <g text-anchor="middle"><text x="420" y="109" font-size="23" font-weight="700">50,7%</text><text x="420" y="132" font-size="15">HTML</text></g>
+    <text x="30" y="86">Repositórios públicos</text><text x="308" y="86" text-anchor="end" font-weight="700">5</text>
+    <text x="30" y="127">Linguagens</text><text x="308" y="127" text-anchor="end" font-weight="700">3</text>
+    <text x="30" y="168">Estrelas recebidas</text><text x="308" y="168" text-anchor="end" font-weight="700">0</text>
+    <g fill="#08683c"><rect x="555" y="62" width="231" height="12"/><circle cx="562" cy="101" r="6"/></g>
+    <text x="580" y="107">HTML</text><text x="1010" y="107" text-anchor="end" font-weight="700">50,7%</text>
+    <g fill="#2eaa69"><rect x="786" y="62" width="151" height="12"/><circle cx="562" cy="135" r="6"/></g>
+    <text x="580" y="141">CSS</text><text x="1010" y="141" text-anchor="end" font-weight="700">33,2%</text>
+    <g fill="#80d899"><rect x="937" y="62" width="73" height="12"/><circle cx="562" cy="169" r="6"/></g>
+    <text x="580" y="175">JavaScript</text><text x="1010" y="175" text-anchor="end" font-weight="700">16,1%</text>
+  </g>
+</svg>
