@@ -2,7 +2,7 @@
 
 <a href="https://www.linkedin.com/in/iuri-teles-santos-023049262/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
 <a href="https://discord.com/users/1204764081517633616"><img src="./assets/discord.svg" alt="Discord" /></a>
-<a href="https://github.com/Yurirev/eden"><img src="./assets/eden.svg" alt="Éden Tabletop" /></a>
+
 
 <table>
 <tr>
