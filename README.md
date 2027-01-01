@@ -3,34 +3,10 @@
 <a href="https://www.linkedin.com/in/iuri-teles-santos-023049262/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
 <a href="https://discord.com/users/1204764081517633616"><img src="./assets/discord.svg" alt="Discord" /></a>
 
-
-<table>
-<tr>
-<td valign="top" width="58%">
-
-### No momento
-
-- Já estou matriculado em **Análise e Desenvolvimento de Sistemas (ADS)**. As aulas começam em 2027.
-- Pratico **lógica de programação** e já fiz meus primeiros exercícios em Java.
-- Agora vou começar pelo **front-end**: **HTML**, **CSS** e **JavaScript**, com o Curso em Vídeo.
-- Depois vem o **back-end** com **Java**, para chegar ao **full stack**.
-- Estou criando o **Terras Rubras**, um sistema de RPG de mesa que se passa no sertão, com cangaço e elementos sobrenaturais.
-- Aprendo a programar para construir as minhas próprias ferramentas.
-
-</td>
-<td valign="top" width="42%">
-
-### Próximos passos
-
-- [ ] Terminar o curso de lógica de programação
-- [ ] Montar minhas primeiras páginas com HTML e CSS
-- [ ] Deixar as páginas interativas com JavaScript
-- [ ] Voltar para o Java e aprender orientação a objetos
-- [ ] Ir mais fundo em Git e GitHub
-
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/estudos-mobile.svg" />
+  <img width="100%" src="./assets/estudos.svg" alt="No momento. Já estou matriculado em Análise e Desenvolvimento de Sistemas (ADS). As aulas começam em 2027. Pratico lógica de programação e já fiz meus primeiros exercícios em Java. Agora vou começar pelo front-end: HTML, CSS e JavaScript, com o Curso em Vídeo. Depois vem o back-end com Java, para chegar ao full stack. Estou criando o Terras Rubras, um sistema de RPG de mesa que se passa no sertão, com cangaço e elementos sobrenaturais. Aprendo a programar para construir as minhas próprias ferramentas. Próximos passos. Terminar o curso de lógica de programação. Montar minhas primeiras páginas com HTML e CSS. Deixar as páginas interativas com JavaScript. Voltar para o Java e aprender orientação a objetos. Ir mais fundo em Git e GitHub." />
+</picture>
 
 ## Meu GitHub
 

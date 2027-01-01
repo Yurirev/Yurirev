@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="476" viewBox="0 0 900 476" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#153D2B">
+  <rect width="100%" height="100%" rx="18" fill="#E1F5E8"/>
+  <path d="M507 28V448" stroke="#ADD9BE"/>
+  <g transform="translate(28 44)">
+    <text font-size="22" font-weight="700" fill="#115737">No momento</text>
+    <circle cx="4" cy="48" r="3.5" fill="#197548"/>
+    <text x="23" y="53">Já estou matriculado em</text>
+    <text x="23" y="75"><tspan font-weight="700">Análise e Desenvolvimento de Sistemas (ADS)</tspan>.</text>
+    <text x="23" y="97">As aulas começam em 2027.</text>
+    <circle cx="4" cy="126" r="3.5" fill="#197548"/>
+    <text x="23" y="131">Pratico <tspan font-weight="700">lógica de programação</tspan> e já fiz meus</text>
+    <text x="23" y="153">primeiros exercícios em Java.</text>
+    <circle cx="4" cy="182" r="3.5" fill="#197548"/>
+    <text x="23" y="187">Agora vou começar pelo <tspan font-weight="700">front-end</tspan>: <tspan font-weight="700">HTML, CSS</tspan></text>
+    <text x="23" y="209"><tspan font-weight="700">e JavaScript</tspan>, com o Curso em Vídeo.</text>
+    <circle cx="4" cy="238" r="3.5" fill="#197548"/>
+    <text x="23" y="243">Depois vem o <tspan font-weight="700">back-end</tspan> com <tspan font-weight="700">Java,</tspan> para chegar</text>
+    <text x="23" y="265">ao <tspan font-weight="700">full stack</tspan>.</text>
+    <circle cx="4" cy="294" r="3.5" fill="#197548"/>
+    <text x="23" y="299">Estou criando o <tspan font-weight="700">Terras Rubras</tspan>, um sistema de</text>
+    <text x="23" y="321">RPG de mesa que se passa no sertão, com</text>
+    <text x="23" y="343">cangaço e elementos sobrenaturais.</text>
+    <circle cx="4" cy="372" r="3.5" fill="#197548"/>
+    <text x="23" y="377">Aprendo a programar para construir as minhas</text>
+    <text x="23" y="399">próprias ferramentas.</text>
+  </g>
+  <g transform="translate(536 44)">
+    <text font-size="22" font-weight="700" fill="#115737">Próximos passos</text>
+    <rect x="0" y="41" width="13" height="13" rx="3" fill="none" stroke="#197548" stroke-width="1.6"/>
+    <text x="23" y="53">Terminar o curso de lógica</text>
+    <text x="23" y="75">de programação</text>
+    <rect x="0" y="111" width="13" height="13" rx="3" fill="none" stroke="#197548" stroke-width="1.6"/>
+    <text x="23" y="123">Montar minhas primeiras</text>
+    <text x="23" y="145">páginas com HTML e CSS</text>
+    <rect x="0" y="181" width="13" height="13" rx="3" fill="none" stroke="#197548" stroke-width="1.6"/>
+    <text x="23" y="193">Deixar as páginas interativas</text>
+    <text x="23" y="215">com JavaScript</text>
+    <rect x="0" y="251" width="13" height="13" rx="3" fill="none" stroke="#197548" stroke-width="1.6"/>
+    <text x="23" y="263">Voltar para o Java e aprender</text>
+    <text x="23" y="285">orientação a objetos</text>
+    <rect x="0" y="321" width="13" height="13" rx="3" fill="none" stroke="#197548" stroke-width="1.6"/>
+    <text x="23" y="333">Ir mais fundo em Git e GitHub</text>
+  </g>
+</svg>
